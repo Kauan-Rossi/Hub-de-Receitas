@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-image: url(img/fundo-preto.jpg);
+    height: 100vh;
+    padding: 50px 200px;
+}
+
+main{
+    background-image: radial-gradient(white, beige);
+    border-radius: 25px;
+    height: 90vh;
+    display: flex;
+}
+section{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+iframe{
+    width: 80%;
+    height: 80%;
+    margin: 10px auto;
+    border: 4px solid red;
+    border-radius: 5px;
+    box-shadow: 3px 3px 10px black;
+}
+.link{
+    margin: auto;
+    width: 10%;
+    
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+    
+}
+.link img{
+    margin-top: 5%;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px black;
+}
+.link img:hover{
+    opacity: 0.8;
+ 
+}
+.seta{
+    width: 10%;
+    margin: auto;
+}
+.seta img{
+    width: 100%;
+    rotate: 180deg;
+
+}
+.seta img:hover{
+    opacity: 0.6;
+}
